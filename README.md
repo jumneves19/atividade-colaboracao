@@ -1,2 +1,2 @@
 # atividade-colaboracao
-Commit realizado pelo colaborador convidado.
+Commit realizado pela proprietária do repositório.
